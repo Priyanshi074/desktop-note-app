@@ -2,9 +2,11 @@
 
 # dependencies
 /node_modules
+dist/
+.env
+*.exe
 /.pnp
 .pnp.js
-
 # testing
 /coverage
 
